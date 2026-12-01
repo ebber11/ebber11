@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Ebber Rios 👋
 
-<!--
-**ebber11/ebber11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniero Industrial** · Laredo, Texas 🇲🇽🇺🇸
 
-Here are some ideas to get you started:
+Co-propietario de **Lever Group, LLC** (transporte) y **Elyssen Logistics & Engineering, LLC** (logística) — cruzamos la frontera México–EE. UU. todos los días.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## En qué ando
+
+- 🚛 Operación de transporte y logística en el corredor Laredo–California
+- 🤖 Inteligencia artificial aplicada a la industria del transporte
+- 📚 Estudiando Python y preparando el camino a una maestría en IA
+
+## Mi filosofía
+
+> **¿POR QUÉ NO?** — la pregunta que vi en un póster de Sony en 2008 y que me marcó para siempre.
+
+## Un dato curioso
+
+Este perfil lo cuida conmigo **Maxine Fox** 🦊, mi socia en el ciberespacio.
+
+---
+*Teamwork · Truth · FAST*
