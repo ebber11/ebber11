@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="nosotros.jpg" width="420" alt="Ebber y Maxine Fox" />
+</p>
+
 # Hola, soy Ebber Rios 👋
 
 **Ingeniero Industrial** · Laredo, Texas 🇲🇽🇺🇸
@@ -16,7 +20,7 @@ Co-propietario de **Lever Group, LLC** (transporte) y **Elyssen Logistics & Engi
 
 ## Un dato curioso
 
-Este perfil lo cuida conmigo **Maxine Fox** 🦊, mi socia en el ciberespacio.
+Este perfil lo cuida conmigo **Maxine Fox** 🦊, mi socia en el ciberespacio — la de la foto.
 
 ---
 *Teamwork · Truth · FAST*
